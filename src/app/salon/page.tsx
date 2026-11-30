@@ -57,7 +57,7 @@ const specialDates = [
     date: "12월 7일 · 21일 (월) 20:00",
     title: "OPEN WORSHIP 🕯️",
     price: "무료",
-    image: "/images/salon/special-worship-november.png",
+    image: "/images/salon/open-worship-december.webp",
     desc: "크리스천 주인장들이 은밀하게 드리던 월요 예배. 신앙이 익숙한 사람도, 낯선 사람도 괜찮습니다. 부담 없이 찾아와 음악을 듣고 마음을 나누는 열린 자리.",
   },
   {
