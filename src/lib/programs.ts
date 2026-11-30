@@ -121,36 +121,6 @@ export const PROGRAMS: Program[] = [
     price: 15000,
     capacity: 20,
   },
-  // 12월 스페셜
-  {
-    id: "s1207-worship",
-    type: "special",
-    date: "2026-12-07",
-    dateLabel: "12월 7일 (월) 20:00",
-    title: "OPEN WORSHIP 🕯️",
-    subtitle: "크리스천 주인장들이 은밀하게 드리던 월요 예배. 신앙이 익숙한 사람도, 낯선 사람도 환영합니다.",
-    price: 0,
-    capacity: 20,
-  },
-  {
-    id: "s1221-worship",
-    type: "special",
-    date: "2026-12-21",
-    dateLabel: "12월 21일 (월) 20:00",
-    title: "OPEN WORSHIP 🕯️",
-    subtitle: "크리스천 주인장들이 은밀하게 드리던 월요 예배. 신앙이 익숙한 사람도, 낯선 사람도 환영합니다.",
-    price: 0,
-    capacity: 20,
-  },
-  {
-    id: "s1226-anniversary",
-    type: "special",
-    date: "2026-12-26",
-    dateLabel: "12월 26일 (토)",
-    title: "코이노니아 1주년 파티 🎂",
-    subtitle: "지난 1년간 이곳을 채워준 사람들과 함께 축하하는 날. 코이노니아의 식구들 '곁'과 함께 준비합니다.",
-    price: 0,
-  },
 ];
 
 /* ──────────────────────────────────────────────────────────────
