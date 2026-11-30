@@ -120,7 +120,6 @@ export const PROGRAMS: Program[] = [
     subtitle: "지난온 한 해를 회고합니다. 기억하고 싶은 순간, 고마웠던 사람, 달라진 나의 모습을 돌아보아요.",
     price: 15000,
     capacity: 20,
-    note: "음료 1잔 포함",
   },
   // 12월 스페셜
   {
