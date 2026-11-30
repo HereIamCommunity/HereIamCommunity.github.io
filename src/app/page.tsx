@@ -8,33 +8,33 @@ export default function Home() {
       <PotluckPopup />
 
 
-      {/* ── 0-1. 뮤직나잇 배너 ── */}
+      {/* ── 0-1. 12월 살롱 배너 ── */}
       <Link
         href="/salon"
-        className="group flex flex-col sm:flex-row items-stretch bg-[#7a1515] border-b border-white/5 hover:bg-[#8c1a1a] transition-colors duration-300 overflow-hidden"
+        className="group flex flex-col sm:flex-row items-stretch bg-[#372a14] border-b border-white/5 hover:bg-[#412f17] transition-colors duration-300 overflow-hidden"
       >
-        <div className="relative w-full sm:w-44 md:w-56 h-44 sm:h-auto shrink-0 overflow-hidden">
+        <div className="relative w-full sm:w-56 md:w-72 h-56 sm:h-auto shrink-0 overflow-hidden">
           <Image
-            src="/images/salon/music-night-nov27.webp"
-            alt="HOMEMAGE 3 — 뮤직나잇 11월 27일"
+            src="/images/salon/calendar-december.png"
+            alt="코이노니아 12월 살롱 캘린더"
             width={960}
             height={960}
-            className="w-full h-full object-cover object-center"
+            className="w-full h-full object-cover object-top"
           />
         </div>
         <div className="flex flex-col justify-center px-7 md:px-12 py-7 md:py-10 gap-2">
           <p className="text-[#f5c6a0] text-[10px] tracking-[0.35em] uppercase font-semibold">
-            November 27 · Music Night
+            December · 12월 살롱
           </p>
           <h2 className="text-xl md:text-2xl font-light text-white leading-snug">
-            HOMEMAGE 3<br />
-            <span className="text-[#f5c6a0] font-medium">우리 같이 뮤직나잇 즐겨요.</span>
+            접빈객, 캐럴 연주회,<br />
+            <span className="text-[#f5c6a0] font-medium">그리고 1주년 파티.</span>
           </h2>
           <p className="text-white/50 text-xs leading-relaxed">
-            11월 27일 (금) 오후 8시 · Guest: CO_OS × PIDA · koinonia
+            포틀럭 · 프라이데이나잇 · 오픈워십 · 코이노니아 1주년
           </p>
           <span className="mt-2 self-start inline-flex items-center gap-2 bg-white/15 text-white text-xs font-semibold px-5 py-2.5 rounded-full group-hover:bg-white/25 transition-colors duration-300">
-            자세히 보기
+            12월 프로그램 보기
             <span className="group-hover:translate-x-1 transition-transform duration-300">→</span>
           </span>
         </div>

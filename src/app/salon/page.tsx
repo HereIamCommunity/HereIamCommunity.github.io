@@ -3,76 +3,69 @@ import SalonBookingForm from "@/components/SalonBookingForm";
 import LightboxImage from "@/components/LightboxImage";
 
 export const metadata = {
-  title: "살롱 11월 프로그램 | 코이노니아",
-  description: "생일파티, 제철과일, 종가음식, 연애담, 머더미스터리, 리딩클럽, 뮤직나잇까지. 코이노니아 11월 살롱 프로그램 신청.",
+  title: "살롱 12월 프로그램 | 코이노니아",
+  description: "접빈객 환대의 식탁, 산례재즈트리오 캐럴 연주회, 보드게임 나잇, 회고 모임, 오픈워십, 1주년 파티. 코이노니아 12월 살롱 프로그램 신청.",
 };
 
 const potluckDates = [
   {
-    date: "11월 4일 (수)",
-    title: "11월 생일파티: 알베르 카뮈 생일파티 🎂",
-    price: "10,000원",
-    desc: "11월에 태어난 사람도, 카뮈를 좋아하는 사람도 함께! 좋아하는 음식과 이야기, 문장을 나눠요.",
+    date: "12월 2일 (수)",
+    title: "접빈객 : 배우고 어울리며 차리는 한 상",
+    price: "마감",
+    desc: "수운잡방 조리법으로 함께 만들고 나누는 종가 식탁.",
   },
   {
-    date: "11월 11일 (수)",
-    title: "제철과일 포틀럭 🍎",
-    price: "20,000원",
-    desc: "함께 식사한 뒤, 지금 가장 맛있는 제철과일을 같이 먹고 그 과일에 대해 조금 더 알아가는 시간. 계절을 맛보고, 알게 된 이야기도 함께 나눠봅니다.",
+    date: "12월 9일 (수)",
+    title: "접빈객 : 나와 지구를 돌보는 식탁",
+    price: "마감",
+    desc: "제철 채식 식재료로 차리는 환대의 식탁.",
   },
   {
-    date: "11월 18일 · 25일, 12월 2일 · 9일 · 16일 (수)",
-    title: "종가음식 포틀럭 🍽️",
-    price: "무료",
-    desc: "한국정신문화재단과 함께 안동의 종가문화와 종가음식을 알아보는 시간. 종가음식을 직접 맛보며 안동의 종가문화도 조금 더 가까이 만나봅니다.",
+    date: "12월 16일 (수)",
+    title: "접빈객 : 추억을 나누는 연말의 식탁",
+    price: "무료 · 8석",
+    desc: "연말을 함께하는 마지막 종가 식탁.",
   },
 ];
 
 const fridayDates = [
   {
-    date: "11월 6일 (금)",
-    title: "토크살롱: 연애담 💝",
-    badge: "토크",
-    price: "18,000원",
-    desc: "연애 얘기, 어디까지 해봤나요? 설레었던 이야기부터 망한 이야기까지. 오늘만큼은 밤새 연애 얘기해도 됩니다.",
+    date: "12월 4일 (금)",
+    title: "산례재즈트리오 캐럴 연주회 🎷",
+    badge: "라이브",
+    price: "무료 입장",
+    desc: "크리스마스를 앞두고 듣는 산례재즈트리오의 캐럴 라이브. 에프터 파티 22:00–24:00.",
   },
   {
-    date: "11월 13일 (금)",
-    title: "보드게임 나잇: Murder Mystery 🔍",
+    date: "12월 11일 (금)",
+    title: "보드게임 나잇 🎲",
     badge: "게임",
     price: "20,000원",
-    desc: "우리 중에 범인이 있다. 먹고 떠들고 의심하며 즐기는 머더미스터리 나잇.",
+    desc: "다양한 보드게임으로 채우는 금요일 밤. 처음 오는 분도, 보드게임이 처음인 분도 환영!",
   },
   {
-    date: "11월 20일 (금)",
-    title: "리딩클럽: 가을엔 읽고 쓰자 📖",
+    date: "12월 18일 (금)",
+    title: "2026년 회고 모임 ✍",
     badge: "리딩",
-    price: "15,000원",
-    desc: "같은 글을 함께 읽고 각자 마음에 남은 것을 짧게 써보는 시간.",
-  },
-  {
-    date: "11월 27일 (금)",
-    title: "뮤직 나잇: HOME MADE 🎵",
-    badge: "음악",
-    price: "20,000원",
-    desc: "11월의 마지막 금요일, 음악과 사람으로 채우는 작은 홈메이드 나잇. 추워지는 늦가을 밤, 홈메이드의 소울 팝 함께 들어요!",
+    price: "15,000원 (음료 포함)",
+    desc: "지난온 한 해를 회고합니다. 기억하고 싶은 순간, 고마웠던 사람, 달라진 나의 모습을 돌아보아요.",
   },
 ];
 
 const specialDates = [
   {
-    date: "11월 21일 (토) 15:00",
-    title: "아무튼 뜨개 살롱 🧶",
-    price: "10,000원",
-    image: "/images/salon/special-knitting-november.png",
-    desc: "날이 쌀쌀해졌으니 다시 실과 바늘을 꺼낼 때가 왔습니다. 한 코씩 천천히 뜨개를 하며 손을 움직이고 이야기를 나누는 오후. 호스트: 현정 (@sisol.made)",
-  },
-  {
-    date: "11월 9일 · 23일 (월) 시간미정",
+    date: "12월 7일 · 21일 (월) 20:00",
     title: "OPEN WORSHIP 🕯️",
     price: "무료",
     image: "/images/salon/special-worship-november.png",
-    desc: "크리스천 주인장들이 은밀하게 드리던 월요 예배를 11월엔 격주로 오픈합니다. 신앙이 익숙한 사람도, 낯선 사람도 괜찮습니다. 부담 없이 찾아와 음악을 듣고 마음을 나누는 열린 자리.",
+    desc: "크리스천 주인장들이 은밀하게 드리던 월요 예배. 신앙이 익숙한 사람도, 낯선 사람도 괜찮습니다. 부담 없이 찾아와 음악을 듣고 마음을 나누는 열린 자리.",
+  },
+  {
+    date: "12월 26일 (토)",
+    title: "코이노니아 1주년 파티 🎂",
+    price: "무료",
+    image: "/images/salon/anniversary-party.png",
+    desc: "코이노니아의 첫 번째 생일! 지난 1년간 이곳을 채워준 사람들과 함께 축하하는 날. 이번 파티는 코이노니아의 식구들 '곁'과 함께 준비합니다.",
   },
 ];
 
@@ -101,14 +94,14 @@ export default function SalonPage() {
         </div>
       </section>
 
-      {/* ── 11월 캘린더 ── */}
+      {/* ── 12월 캘린더 ── */}
       <section id="calendar" className="py-12 px-6 md:px-16 bg-[#faf9f7] scroll-mt-16">
         <div className="max-w-3xl mx-auto">
-          <p className="text-[#ff6b35] text-xs tracking-[0.3em] uppercase mb-6 font-medium">November Calendar · 11월 일정</p>
+          <p className="text-[#ff6b35] text-xs tracking-[0.3em] uppercase mb-6 font-medium">December Calendar · 12월 일정</p>
           <div className="relative w-full rounded-2xl overflow-hidden shadow-sm">
             <LightboxImage
-              src="/images/salon/calendar-november.png"
-              alt="코이노니아 11월 살롱 캘린더"
+              src="/images/salon/calendar-december.png"
+              alt="코이노니아 12월 살롱 캘린더"
               width={900}
               height={700}
               className="w-full h-auto"
@@ -125,20 +118,20 @@ export default function SalonPage() {
               <p className="text-[#296973] text-xs tracking-[0.3em] uppercase mb-3 font-medium">Wednesday Potluck</p>
               <h2 className="text-3xl md:text-4xl font-light text-[#372a14] mb-4">수요 포틀럭</h2>
               <p className="text-gray-600 leading-relaxed mb-2">
-                각자의 음식을 하나씩 가져와 함께 나누는 소셜 다이닝.
+                안동의 오래된 손님맞이 문화인 &lsquo;접빈객&rsquo;을 통해 환대의 식탁을 경험합니다.
               </p>
-              <p className="text-gray-400 text-sm mb-6">매주 수요일 19:00 시작</p>
+              <p className="text-gray-400 text-sm mb-6">매주 수요일 19:00 시작 · 무료</p>
               <div className="grid grid-cols-2 gap-2">
                 <LightboxImage
-                  src="/images/salon/potluck-poster-1-november.png"
-                  alt="수요 포틀럭 11월 1"
+                  src="/images/salon/potluck-december.png"
+                  alt="수요 포틀럭 12월 1"
                   width={200}
                   height={260}
                   className="w-full h-auto rounded-xl"
                 />
                 <LightboxImage
-                  src="/images/salon/potluck-poster-2-november.png"
-                  alt="수요 포틀럭 11월 2"
+                  src="/images/salon/potluck-december-2.png"
+                  alt="수요 포틀럭 12월 2"
                   width={200}
                   height={260}
                   className="w-full h-auto rounded-xl"
@@ -178,24 +171,17 @@ export default function SalonPage() {
                 한 주를 마무리하고 주말을 코이노니아에서 시작하는 금요일 밤.
               </p>
               <p className="text-white/40 text-sm mb-6">매주 금요일 20:00 시작</p>
-              <div className="grid grid-cols-3 gap-2">
+              <div className="grid grid-cols-2 gap-2">
                 <LightboxImage
-                  src="/images/salon/friday-poster-1-november.png"
-                  alt="프라이데이나잇 11월 1"
+                  src="/images/salon/friday-december.png"
+                  alt="프라이데이나잇 12월 1"
                   width={200}
                   height={260}
                   className="w-full h-auto rounded-xl"
                 />
                 <LightboxImage
-                  src="/images/salon/friday-poster-2-november.png"
-                  alt="프라이데이나잇 11월 2"
-                  width={200}
-                  height={260}
-                  className="w-full h-auto rounded-xl"
-                />
-                <LightboxImage
-                  src="/images/salon/friday-poster-3-november.png"
-                  alt="프라이데이나잇 11월 3"
+                  src="/images/salon/friday-december-2.png"
+                  alt="프라이데이나잇 12월 2"
                   width={200}
                   height={260}
                   className="w-full h-auto rounded-xl"
@@ -229,79 +215,12 @@ export default function SalonPage() {
         </div>
       </section>
 
-      {/* ── 화요 아뜰리에 ── */}
-      <section className="py-16 md:py-20 px-6 md:px-16 bg-[#faf9f7]">
-        <div className="max-w-5xl mx-auto">
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-start">
-            <div>
-              <p className="text-[#296973] text-xs tracking-[0.3em] uppercase mb-3 font-medium">Tuesday Atelier</p>
-              <h2 className="text-3xl md:text-4xl font-light text-[#372a14] mb-4">화요 아뜰리에</h2>
-              <p className="text-gray-600 leading-relaxed mb-6">
-                다양한 재료로 나만의 작품을 만들어 보는 3주.
-              </p>
-              <div className="space-y-4 mb-8">
-                {[
-                  {
-                    week: "Week 1",
-                    theme: "스치는 길의 조화",
-                    date: "11월 10일 (화) 19:30",
-                    desc: "다양한 종류의 미술 재료를 자유롭게 그어서 그들의 조화가 어우러지는 과정을 통해 완성되는 예술 경험",
-                  },
-                  {
-                    week: "Week 2",
-                    theme: "숨겨진 아티스트",
-                    subtitle: "Stencil Street Art",
-                    date: "11월 17일 (화) 19:30",
-                    desc: "그래피티, 스텐실, 포스터 등 다양한 기법을 사용하며 자유로운 표현과 사회적 메시지 전달이 특징인 스트리트 아트를 경험",
-                  },
-                  {
-                    week: "Week 3",
-                    theme: "우리 흔적을 모아모아",
-                    subtitle: "Mixed Media Collage",
-                    date: "11월 24일 (화) 19:30",
-                    desc: "사진을 오리고 붙이고, 그 위에 그림을 그리고, 페인트나 스프레이까지 더해 하나의 이미지로 만드는 혼합 매체 콜라주",
-                  },
-                ].map((item) => (
-                  <div key={item.week} className="border-l-2 border-[#296973]/30 pl-5 py-1">
-                    <div className="flex items-center justify-between mb-0.5">
-                      <p className="text-xs text-[#296973] font-semibold tracking-wide">{item.date}</p>
-                      <span className="text-xs text-gray-400">10,000원</span>
-                    </div>
-                    <p className="font-medium text-[#372a14] text-sm">
-                      <span className="text-[10px] text-[#296973]/60 mr-1.5 font-normal">{item.week}</span>
-                      {item.theme}
-                      {item.subtitle && <span className="text-xs text-gray-400 font-normal ml-1">· {item.subtitle}</span>}
-                    </p>
-                    <p className="text-xs text-gray-500 leading-relaxed mt-1">{item.desc}</p>
-                  </div>
-                ))}
-              </div>
-              <a
-                href="#booking"
-                className="inline-flex items-center gap-2 bg-[#296973] text-white text-sm font-semibold px-7 py-3 rounded-full hover:bg-[#1e5059] transition-colors"
-              >
-                화요 아뜰리에 신청 →
-              </a>
-            </div>
-            <div className="flex items-center justify-center">
-              <LightboxImage
-                src="/images/salon/atelier-november.png"
-                alt="화요 아뜰리에"
-                width={1080}
-                height={1350}
-                className="w-full max-w-sm h-auto rounded-2xl shadow-sm"
-              />
-            </div>
-          </div>
-        </div>
-      </section>
-
       {/* ── Someday Salons ── */}
       <section className="py-16 md:py-20 px-6 md:px-16 bg-white">
         <div className="max-w-5xl mx-auto">
           <p className="text-[#ff6b35] text-xs tracking-[0.3em] uppercase mb-3 font-medium">Someday Salons</p>
           <h2 className="text-3xl md:text-4xl font-light text-[#372a14] mb-2">그 외 스페셜</h2>
-          <p className="text-gray-400 text-sm mb-10">토·월요일에 열리는 소규모 특별 모임</p>
+          <p className="text-gray-400 text-sm mb-10">월·토요일에 열리는 소규모 특별 모임</p>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
             {specialDates.map((item) => (
               <div key={item.date} className="bg-[#faf9f7] rounded-2xl overflow-hidden border border-gray-100">
@@ -322,6 +241,25 @@ export default function SalonPage() {
                 </div>
               </div>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ── 1월 운영 안내 ── */}
+      <section className="py-8 px-6 md:px-16 bg-[#f0ece4]">
+        <div className="max-w-5xl mx-auto flex items-start gap-4">
+          <div className="w-0.5 self-stretch bg-[#296973]/30 rounded-full shrink-0" />
+          <div>
+            <p className="text-xs text-[#296973] font-semibold tracking-wide mb-1">1월 운영 안내</p>
+            <p className="text-sm text-[#372a14]">12월 26일 이후 살롱 프로그램 없이 공간 대여만 운영합니다.</p>
+            <a
+              href="https://instagram.com/koinonia_andong"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-xs text-[#ff6b35] mt-0.5 inline-block"
+            >
+              DM으로 문의 → @koinonia_andong
+            </a>
           </div>
         </div>
       </section>
